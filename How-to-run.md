@@ -1,1 +1,1 @@
-Welcome to the Discord-Custom-Status-Changer wiki!
+Ok you are going to need python, preferably python 3.8 and not some old outdated version. you are also going to want the latest version of chrome web driver installed as well as selenium, webdrivermanager, and configparser. You can install these by running pip install selenium, pip install configparser, and pip install webdriver-manager. If you need help add me on discord Finn#6575
